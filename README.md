@@ -13,6 +13,6 @@ docker pull ghcr.io/elegant996/radarr:master
 
 For `develop` branch pre-releases use:
 ```
-docker pull ghcr.io/elegant996/radarr:7.1.0.10948
+docker pull ghcr.io/elegant996/radarr:7.1.1.11035
 docker pull ghcr.io/elegant996/radarr:develop
 ```
