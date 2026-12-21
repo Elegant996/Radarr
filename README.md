@@ -7,7 +7,7 @@ This repo will periodically check Radarr for updates and build a container image
 
 For `master` branch releases use:
 ```
-docker pull ghcr.io/elegant996/radarr:7.0.3.10918
+docker pull ghcr.io/elegant996/radarr:7.1.2.11103
 docker pull ghcr.io/elegant996/radarr:master
 ```
 
